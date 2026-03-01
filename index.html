@@ -1,0 +1,433 @@
+﻿<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>The George Lab | Protocol Repository</title>
+    <link rel="stylesheet" href="styles.css" />
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <header class="hero-band">
+      <h1>The George Lab</h1>
+      <p class="subtitle">
+        Studying Hereditary Breast and Ovarian Cancer (HBOC) &amp; Identifying High-Risk Populations.
+      </p>
+      <div class="cta-row">
+        <button class="cta-pill" type="button">
+          <span class="pill-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+              <path
+                d="M5 4.75C5 3.78 5.78 3 6.75 3h9.5C17.22 3 18 3.78 18 4.75V21l-6-3-6 3V4.75Z"
+                fill="currentColor"
+              />
+            </svg>
+          </span>
+          <span id="protocolCount">11 Protocols</span>
+        </button>
+        <button class="cta-pill secondary" type="button">
+          <span class="pill-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+              <path
+                d="M7 8.5C7 6.57 8.57 5 10.5 5h3c1.93 0 3.5 1.57 3.5 3.5V12c0 1.93-1.57 3.5-3.5 3.5H12l-3.5 3v-3H10.5C8.57 15.5 7 13.93 7 12V8.5Z"
+                fill="currentColor"
+              />
+            </svg>
+          </span>
+          AI Assistant
+        </button>
+      </div>
+      <div class="hero-wave" aria-hidden="true"></div>
+    </header>
+
+    <main class="page">
+
+      <section class="layout">
+        <section class="protocols">
+          <section class="viewer-panel" id="viewerPanel" aria-live="polite" hidden>
+            <div class="viewer-header">
+              <div>
+                <h2 id="viewerTitle">Select a protocol to preview</h2>
+                <p class="viewer-subtitle">Your PDF will load here so you can keep the assistant open.</p>
+              </div>
+              <div class="viewer-actions">
+                <a class="text-link" id="viewerLink" href="#" target="_blank" rel="noreferrer">Open in new tab</a>
+                <button class="viewer-fullscreen" id="viewerFullscreenToggle" type="button" aria-pressed="false" aria-label="Toggle PDF fullscreen">
+                  Full screen PDF
+                </button>
+                <button class="viewer-close" id="viewerClose" type="button" aria-label="Close preview">
+                  <span aria-hidden="true">×</span>
+                </button>
+              </div>
+            </div>
+            <div class="viewer-frame">
+              <iframe id="viewerFrame" title="Protocol PDF" src="" loading="lazy"></iframe>
+            </div>
+          </section>
+          <div class="search-bar">
+            <span class="search-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                <path
+                  d="M11 4a7 7 0 0 1 5.62 11.18l3.1 3.1-1.42 1.42-3.1-3.1A7 7 0 1 1 11 4Zm0 2a5 5 0 1 0 0 10 5 5 0 0 0 0-10Z"
+                  fill="currentColor"
+                />
+              </svg>
+            </span>
+            <label class="sr-only" for="searchInput">Search protocols</label>
+            <input
+              id="searchInput"
+              type="search"
+              placeholder="Search protocols..."
+              autocomplete="off"
+            />
+          </div>
+
+          <div class="protocol-list" id="protocolList">
+            <article
+              class="protocol-card"
+              data-title="Tumor Breast - SCALE Single Nuclei Isolation"
+              data-tags="breast tumor nuclei isolation"
+              data-summary="Miltenyi nuclei isolation using OctoMACS and ScalePlex for tumor breast tissue (150-200 mg)."
+              data-file="protocols/Normal Tumor Breast SCALE Single Nuclei Isolation Updated Protocol.pdf"
+              style="--i: 1"
+            >
+              <div class="card-header">
+                <div>
+                  <h3>Tumor Breast - SCALE Single Nuclei Isolation</h3>
+                  <p class="summary">
+                    Miltenyi nuclei isolation using OctoMACS and ScalePlex for tumor breast tissue (150-200 mg).
+                  </p>
+                </div>
+                <span class="badge">Breast (Tumor)</span>
+              </div>
+              <div class="card-actions">
+                <button class="link-button view-btn" data-file="protocols/Normal Tumor Breast SCALE Single Nuclei Isolation Updated Protocol.pdf" data-title="Tumor Breast - SCALE Single Nuclei Isolation">
+                  View PDF
+                </button>
+                <a class="text-link" href="protocols/Normal Tumor Breast SCALE Single Nuclei Isolation Updated Protocol.pdf" target="_blank" rel="noreferrer">
+                  Open in new tab
+                </a>
+              </div>
+            </article>
+
+            <article
+              class="protocol-card"
+              data-title="Fallopian Tube Tissue Collection & Storage"
+              data-tags="fallopian tube collection storage"
+              data-summary="Standard operating procedure for collecting and storing fresh fallopian tube tissue biospecimens."
+              data-file="protocols/FallopianTube_Collection&Storage.pdf"
+              style="--i: 2"
+            >
+              <div class="card-header">
+                <div>
+                  <h3>Fallopian Tube Tissue Collection & Storage</h3>
+                  <p class="summary">
+                    Standard operating procedure for collecting and storing fresh fallopian tube tissue biospecimens.
+                  </p>
+                </div>
+                <span class="badge">Fallopian Tube</span>
+              </div>
+              <div class="card-actions">
+                <button class="link-button view-btn" data-file="protocols/FallopianTube_Collection&Storage.pdf" data-title="Fallopian Tube Tissue Collection & Storage">
+                  View PDF
+                </button>
+                <a class="text-link" href="protocols/FallopianTube_Collection&Storage.pdf" target="_blank" rel="noreferrer">
+                  Open in new tab
+                </a>
+              </div>
+            </article>
+
+            <article
+              class="protocol-card"
+              data-title="PBMCs - Single Cell Fixation for ScalePlex"
+              data-tags="pbmc fixation scaleplex"
+              data-summary="Thawing PBMCs for single cell processing and ScalePlex fixation protocol."
+              data-file="protocols/PBMCs SCALE Single Nuclei Isolation Updated Protocol 8.13.2025.pdf"
+              style="--i: 3"
+            >
+              <div class="card-header">
+                <div>
+                  <h3>PBMCs - Single Cell Fixation for ScalePlex</h3>
+                  <p class="summary">
+                    Thawing PBMCs for single cell processing and ScalePlex fixation protocol.
+                  </p>
+                </div>
+                <span class="badge">PBMC</span>
+              </div>
+              <div class="card-actions">
+                <button class="link-button view-btn" data-file="protocols/PBMCs SCALE Single Nuclei Isolation Updated Protocol 8.13.2025.pdf" data-title="PBMCs - Single Cell Fixation for ScalePlex">
+                  View PDF
+                </button>
+                <a class="text-link" href="protocols/PBMCs SCALE Single Nuclei Isolation Updated Protocol 8.13.2025.pdf" target="_blank" rel="noreferrer">
+                  Open in new tab
+                </a>
+              </div>
+            </article>
+
+            <article
+              class="protocol-card"
+              data-title="Normal Ovary - SCALE Single Nuclei Isolation"
+              data-tags="ovary nuclei isolation normal"
+              data-summary="Miltenyi nuclei isolation protocol using OctoMACS and ScalePlex for normal ovary tissue (20 +/- 2 mg)."
+              data-file="protocols/Normal Ovary SCALE Single Nuclei Isolation.pdf"
+              style="--i: 4"
+            >
+              <div class="card-header">
+                <div>
+                  <h3>Normal Ovary - SCALE Single Nuclei Isolation</h3>
+                  <p class="summary">
+                    Miltenyi nuclei isolation protocol using OctoMACS and ScalePlex for normal ovary tissue (20 +/- 2 mg).
+                  </p>
+                </div>
+                <span class="badge">Ovary (Normal)</span>
+              </div>
+              <div class="card-actions">
+                <button class="link-button view-btn" data-file="protocols/Normal Ovary SCALE Single Nuclei Isolation.pdf" data-title="Normal Ovary - SCALE Single Nuclei Isolation">
+                  View PDF
+                </button>
+                <a class="text-link" href="protocols/Normal Ovary SCALE Single Nuclei Isolation.pdf" target="_blank" rel="noreferrer">
+                  Open in new tab
+                </a>
+              </div>
+            </article>
+
+            <article
+              class="protocol-card"
+              data-title="Normal Cervix SCALE Single Nuclei Isolation Protocol"
+              data-tags="cervix nuclei isolation normal"
+              data-summary="Miltenyi nuclei isolation protocol using OctoMACS and ScalePlex for normal cervix tissue (20 +/- 2 mg)."
+              data-file="protocols/Normal Cervix SCALE Single Nuclei Isolation Updated Protocol 8.13.25.pdf"
+              style="--i: 5"
+            >
+              <div class="card-header">
+                <div>
+                  <h3>Normal Cervix SCALE Single Nuclei Isolation Protocol</h3>
+                  <p class="summary">
+                    Miltenyi nuclei isolation protocol using OctoMACS and ScalePlex for normal cervix tissue (20 +/- 2 mg).
+                  </p>
+                </div>
+                <span class="badge">Cervix (Normal)</span>
+              </div>
+              <div class="card-actions">
+                <button class="link-button view-btn" data-file="protocols/Normal Cervix SCALE Single Nuclei Isolation Updated Protocol 8.13.25.pdf" data-title="Normal Cervix SCALE Single Nuclei Isolation Updated Protocol 8.13.25">
+                  View PDF
+                </button>
+                <a class="text-link" href="protocols/Normal Cervix SCALE Single Nuclei Isolation Updated Protocol 8.13.25.pdf" target="_blank" rel="noreferrer">
+                  Open in new tab
+                </a>
+              </div>
+            </article>
+
+            <article
+              class="protocol-card"
+              data-title="Normal Breast SCALE Single Nuclei Isolation Protocol"
+              data-tags="breast nuclei isolation normal"
+              data-summary="Miltenyi nuclei isolation protocol using OctoMACS and ScalePlex for normal breast tissue (20 +/- 2 mg)."
+              data-file="protocols/Normal Breast SCALE Single Nuclei Isolation Updated Protocol 8.13.25.pdf"
+              style="--i: 6"
+            >
+              <div class="card-header">
+                <div>
+                  <h3>Normal Breast SCALE Single Nuclei Isolation Protocol</h3>
+                  <p class="summary">
+                    Miltenyi nuclei isolation protocol using OctoMACS and ScalePlex for normal breast tissue (20 +/- 2 mg).
+                  </p>
+                </div>
+                <span class="badge">Breast (Normal)</span>
+              </div>
+              <div class="card-actions">
+                <button class="link-button view-btn" data-file="protocols/Normal Breast SCALE Single Nuclei Isolation Updated Protocol 8.13.25.pdf" data-title="Normal Breast SCALE Single Nuclei Isolation Protocol">
+                  View PDF
+                </button>
+                <a class="text-link" href="protocols/Normal Breast SCALE Single Nuclei Isolation Updated Protocol 8.13.25.pdf" target="_blank" rel="noreferrer">
+                  Open in new tab
+                </a>
+              </div>
+            </article>
+
+            <article
+              class="protocol-card"
+              data-title="Kidney Tissue Nuclei Isolation"
+              data-tags="kidney nuclei isolation"
+              data-summary="Optimized nuclei isolation protocol for kidney tissue and cortical samples."
+              data-file="protocols/protocol-07.pdf"
+              style="--i: 7"
+            >
+              <div class="card-header">
+                <div>
+                  <h3>Kidney Tissue Nuclei Isolation</h3>
+                  <p class="summary">
+                    Optimized nuclei isolation protocol for kidney tissue and cortical samples.
+                  </p>
+                </div>
+                <span class="badge">Kidney</span>
+              </div>
+              <div class="card-actions">
+                <button class="link-button view-btn" data-file="protocols/protocol-07.pdf" data-title="Kidney Tissue Nuclei Isolation">
+                  View PDF
+                </button>
+                <a class="text-link" href="protocols/protocol-07.pdf" target="_blank" rel="noreferrer">
+                  Open in new tab
+                </a>
+              </div>
+            </article>
+
+            <article
+              class="protocol-card"
+              data-title="Heart Tissue Nuclei Isolation"
+              data-tags="heart nuclei isolation"
+              data-summary="Nuclei isolation workflow tailored to cardiac tissue and fibrous samples."
+              data-file="protocols/protocol-08.pdf"
+              style="--i: 8"
+            >
+              <div class="card-header">
+                <div>
+                  <h3>Heart Tissue Nuclei Isolation</h3>
+                  <p class="summary">
+                    Nuclei isolation workflow tailored to cardiac tissue and fibrous samples.
+                  </p>
+                </div>
+                <span class="badge">Heart</span>
+              </div>
+              <div class="card-actions">
+                <button class="link-button view-btn" data-file="protocols/protocol-08.pdf" data-title="Heart Tissue Nuclei Isolation">
+                  View PDF
+                </button>
+                <a class="text-link" href="protocols/protocol-08.pdf" target="_blank" rel="noreferrer">
+                  Open in new tab
+                </a>
+              </div>
+            </article>
+
+            <article
+              class="protocol-card"
+              data-title="Buffer Preparation & Quality Control"
+              data-tags="buffers qc preparation"
+              data-summary="Buffer recipes, preparation notes, and QC checks used across tissue workflows."
+              data-file="protocols/protocol-09.pdf"
+              style="--i: 9"
+            >
+              <div class="card-header">
+                <div>
+                  <h3>Buffer Preparation & Quality Control</h3>
+                  <p class="summary">
+                    Buffer recipes, preparation notes, and QC checks used across tissue workflows.
+                  </p>
+                </div>
+                <span class="badge">Buffers</span>
+              </div>
+              <div class="card-actions">
+                <button class="link-button view-btn" data-file="protocols/protocol-09.pdf" data-title="Buffer Preparation & Quality Control">
+                  View PDF
+                </button>
+                <a class="text-link" href="protocols/protocol-09.pdf" target="_blank" rel="noreferrer">
+                  Open in new tab
+                </a>
+              </div>
+            </article>
+
+            <article
+              class="protocol-card"
+              data-title="Cryopreservation & Long-term Storage"
+              data-tags="cryopreservation storage"
+              data-summary="Cryopreservation workflow, storage temperatures, and thawing notes for preserved samples."
+              data-file="protocols/protocol-10.pdf"
+              style="--i: 10"
+            >
+              <div class="card-header">
+                <div>
+                  <h3>Cryopreservation & Long-term Storage</h3>
+                  <p class="summary">
+                    Cryopreservation workflow, storage temperatures, and thawing notes for preserved samples.
+                  </p>
+                </div>
+                <span class="badge">Storage</span>
+              </div>
+              <div class="card-actions">
+                <button class="link-button view-btn" data-file="protocols/protocol-10.pdf" data-title="Cryopreservation & Long-term Storage">
+                  View PDF
+                </button>
+                <a class="text-link" href="protocols/protocol-10.pdf" target="_blank" rel="noreferrer">
+                  Open in new tab
+                </a>
+              </div>
+            </article>
+
+            <article
+              class="protocol-card"
+              data-title="Biospecimen Transport & Chain of Custody"
+              data-tags="transport chain of custody"
+              data-summary="Packaging, transport conditions, and documentation to preserve sample integrity."
+              data-file="protocols/protocol-11.pdf"
+              style="--i: 11"
+            >
+              <div class="card-header">
+                <div>
+                  <h3>Biospecimen Transport & Chain of Custody</h3>
+                  <p class="summary">
+                    Packaging, transport conditions, and documentation to preserve sample integrity.
+                  </p>
+                </div>
+                <span class="badge">Logistics</span>
+              </div>
+              <div class="card-actions">
+                <button class="link-button view-btn" data-file="protocols/protocol-11.pdf" data-title="Biospecimen Transport & Chain of Custody">
+                  View PDF
+                </button>
+                <a class="text-link" href="protocols/protocol-11.pdf" target="_blank" rel="noreferrer">
+                  Open in new tab
+                </a>
+              </div>
+            </article>
+
+          </div>
+
+          <div class="empty-state" id="emptyState" hidden>
+            No protocols match your search.
+          </div>
+        </section>
+
+        <aside class="assistant" id="assistantPanel">
+          <div class="assistant-header">
+            <div class="assistant-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                <path
+                  d="M12 3l1.7 4.3L18 9l-4.3 1.7L12 15l-1.7-4.3L6 9l4.3-1.7L12 3Zm7 8l.8 2.2L22 14l-2.2.8L19 17l-.8-2.2L16 14l2.2-.8L19 11Z"
+                  fill="currentColor"
+                />
+              </svg>
+            </div>
+            <div>
+              <h2>The George Lab AI Protocol Assistant</h2>
+              <p>Ask questions about any protocol and get quick guidance for George Lab workflows.</p>
+            </div>
+            <div class="assistant-controls">
+              <button class="assistant-expand" id="chatFullscreenToggle" type="button" aria-pressed="false" aria-label="Toggle chat fullscreen">
+                Full screen
+              </button>
+            </div>
+          </div>
+
+          <div class="assistant-body">
+            <div class="chat-window" id="chatWindow" aria-live="polite"></div>
+
+            <form class="chat-form" id="chatForm">
+              <label class="sr-only" for="chatInput">Ask a question</label>
+              <input
+                id="chatInput"
+                type="text"
+                placeholder="Ask about buffers, tissue handling, or a protocol name..."
+              />
+              <button class="primary-btn" type="submit">Send</button>
+            </form>
+
+            <div class="chat-hint">
+              This demo matches your question to protocol titles and summaries. Connect an AI service for full answers.
+            </div>
+          </div>
+        </aside>
+      </section>
+    </main>
+
+  </body>
+</html>
